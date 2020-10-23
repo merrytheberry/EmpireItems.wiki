@@ -1,7 +1,3 @@
-To create item textures you'll need to follow:
-1.Choose your namespace. In our case it's empire_items and locate it under assets.
-2.Create folderw [models,textures] in your namespace folder.
-3.In assets you already have [models,textures,font,optfine,texts] folders
 ### font:
 Can contain custom hud or emojis in default.json(not supported yet)
 ### textures.gui.title:
@@ -22,3 +18,9 @@ Here you should provide your models from minecraft.models.item.item_name.json. A
 ### assets.your_namespace.textures.item
 Here you should put you texture.png . Also contains animated items
 
+### To create item textures you'll need:
+1.Choose item you want to replicate, for example stick. In minecraft.models.item put stick.json and write some stuff as in example.
+
+2.Go to your_namespace.models.item.model_path, shoose your_item.json and wirte some stuff as in example. You can find what "parent" mean in official documentation. Also here you should put your path to textures with namespace.
+
+3.Put your textures in your_namespace.textures.item.path_to_texture. If you want to create animated item, mysterious_amulet.png.mcmeta can help you with that
