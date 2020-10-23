@@ -1,3 +1,11 @@
+### Recomendation:
+Higlhly recommended to use one of the following items and noting else:
+* STICK - for generic items
+* APLLE - for any eatable food
+* WATER_BOTTLE - for any drinkable food
+* ELYTRA - for any elytra
+
+For Weapons and Armor you can use any armor and weapon you want, but don't forget that if you,for exmaple,using attribute GENERIC_ATTACK_SPEED, it'll be different for NETHERITE_SWORD and WOODEN_SWORD. Maybe, you'll have to put negative value.
 ### font:
 Can contain custom hud or emojis in default.json(not supported yet)
 ### textures.gui.title:
