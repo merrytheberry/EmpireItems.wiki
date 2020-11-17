@@ -10,12 +10,19 @@ Every item has default parameters you can't skip:
 * material: String
 * CustomModelData: int
 In addition you can have 
+
 `  pattern:`
+
     `- 'GGG'`
+
     `- 'GXG'`
+
     `- 'GGG'`
+
   `ingridients:`
+
     `G: GOLD_NUGGET`
+
   `amount: 1`
 
 This is default parameters for every item.
