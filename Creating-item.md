@@ -7,6 +7,14 @@ Every item has default parameters you can't skip:
 * texture_path: String
 * material: String
 * CustomModelData: int
+In addition you can have 
+* pattern;
+    - 'GGG'
+    - 'GXG'
+    - 'GGG'
+  ingridients:
+    G: GOLD_NUGGET
+  amount: 1
 
 This is default parameters for every item.
 In addition, you can create custom recipe for every item. It should be located under pattern. 
