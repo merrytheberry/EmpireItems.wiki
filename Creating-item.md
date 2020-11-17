@@ -1,5 +1,13 @@
-Every item has default parameters you can't skip.
-display_name, lore,permission,enabled,texture_path,material and custom_model_data.
+Every item has default parameters you can't skip:
+
+* display_name: String
+* lore: list
+* permission:String
+* enabled: boolean
+* texture_path: String
+* material: String
+* CustomModelData: int
+
 This is default parameters for every item.
 In addition, you can create custom recipe for every item. It should be located under pattern. 
 Item also should have ingridients: section. 
