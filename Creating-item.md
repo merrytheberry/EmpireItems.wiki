@@ -12,7 +12,7 @@ Every item has default parameters you can't skip:
 In addition you can have 
 
  ` pattern:`
-    `- 'GGG'`
+    `- 'GGG'\n`\n
     `- 'GXG'`
     `- 'GGG'`
  `ingridients:`
